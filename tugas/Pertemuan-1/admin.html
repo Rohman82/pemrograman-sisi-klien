@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin - Mahasiswa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 font-sans text-gray-800">
+    <!-- Modal toggle (tanpa JavaScript, pakai checkbox + peer) -->
+    <input type="checkbox" id="modal-toggle" class="peer hidden" />
+
+    <div class="flex min-h-screen">
+      <!-- Sidebar -->
+      <aside class="w-56 bg-blue-900 text-white flex-shrink-0 hidden sm:block">
+        <div class="px-6 py-4 text-xl font-bold border-b border-blue-800">Admin</div>
+        <nav class="mt-4 text-sm">
+          <a href="#" class="flex items-center gap-2 px-6 py-3 text-blue-100 hover:bg-blue-800"> <span>🏠</span> Dashboard </a>
+          <a href="#" class="flex items-center gap-2 px-6 py-3 bg-blue-700 text-white"> <span>🎓</span> Mahasiswa </a>
+        </nav>
+      </aside>
+
+      <!-- Konten utama -->
+      <div class="flex-1 flex flex-col">
+        <!-- Header -->
+        <header class="bg-white shadow-sm px-6 py-4 flex items-center justify-between">
+          <h1 class="text-lg font-bold">Mahasiswa</h1>
+          <div class="w-8 h-8 rounded-full bg-gray-300"></div>
+        </header>
+
+        <!-- Isi -->
+        <main class="flex-1 p-6">
+          <div class="bg-white rounded-lg shadow p-6">
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="font-semibold">Daftar Mahasiswa</h2>
+              <label for="modal-toggle" class="cursor-pointer bg-blue-600 hover:bg-blue-700 text-white text-sm px-4 py-2 rounded"> + Tambah Mahasiswa </label>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm text-left">
+                <thead class="bg-blue-600 text-white">
+                  <tr>
+                    <th class="px-4 py-2 font-semibold">NIM</th>
+                    <th class="px-4 py-2 font-semibold">Nama</th>
+                    <th class="px-4 py-2 font-semibold text-center">Aksi</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="border-b">
+                    <td class="px-4 py-3">20211001</td>
+                    <td class="px-4 py-3">Budi Santoso</td>
+                    <td class="px-4 py-3 text-center space-x-1">
+                      <button class="bg-yellow-500 hover:bg-yellow-600 text-white text-xs px-3 py-1 rounded">Edit</button>
+                      <button class="bg-red-600 hover:bg-red-700 text-white text-xs px-3 py-1 rounded">Hapus</button>
+                    </td>
+                  </tr>
+                  <tr class="border-b bg-gray-50">
+                    <td class="px-4 py-3">20211002</td>
+                    <td class="px-4 py-3">Siti Aminah</td>
+                    <td class="px-4 py-3 text-center space-x-1">
+                      <button class="bg-yellow-500 hover:bg-yellow-600 text-white text-xs px-3 py-1 rounded">Edit</button>
+                      <button class="bg-red-600 hover:bg-red-700 text-white text-xs px-3 py-1 rounded">Hapus</button>
+                    </td>
+                  </tr>
+                  <tr class="border-b">
+                    <td class="px-4 py-3">20211003</td>
+                    <td class="px-4 py-3">Andi Pratama</td>
+                    <td class="px-4 py-3 text-center space-x-1">
+                      <button class="bg-yellow-500 hover:bg-yellow-600 text-white text-xs px-3 py-1 rounded">Edit</button>
+                      <button class="bg-red-600 hover:bg-red-700 text-white text-xs px-3 py-1 rounded">Hapus</button>
+                    </td>
+                  </tr>
+                  <tr class="border-b bg-gray-50">
+                    <td class="px-4 py-3">20211004</td>
+                    <td class="px-4 py-3">Dewi Lestari</td>
+                    <td class="px-4 py-3 text-center space-x-1">
+                      <button class="bg-yellow-500 hover:bg-yellow-600 text-white text-xs px-3 py-1 rounded">Edit</button>
+                      <button class="bg-red-600 hover:bg-red-700 text-white text-xs px-3 py-1 rounded">Hapus</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3">20211005</td>
+                    <td class="px-4 py-3">Rizky Ramadhan</td>
+                    <td class="px-4 py-3 text-center space-x-1">
+                      <button class="bg-yellow-500 hover:bg-yellow-600 text-white text-xs px-3 py-1 rounded">Edit</button>
+                      <button class="bg-red-600 hover:bg-red-700 text-white text-xs px-3 py-1 rounded">Hapus</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center text-xs text-gray-500 py-4">© 2025 Admin Dashboard. All rights reserved.</footer>
+      </div>
+    </div>
+
+    <!-- Modal Form -->
+    <div class="hidden peer-checked:flex fixed inset-0 bg-black/50 items-center justify-center p-4 z-50">
+      <div class="bg-white rounded-lg shadow-xl w-full max-w-md">
+        <div class="flex items-center justify-between px-5 py-3 border-b">
+          <h3 class="font-semibold text-sm">Tambah Mahasiswa</h3>
+          <label for="modal-toggle" class="cursor-pointer text-gray-500 hover:text-gray-800 text-xl leading-none">&times;</label>
+        </div>
+
+        <form class="px-5 py-4 space-y-3">
+          <div>
+            <label for="nim" class="block text-xs font-medium mb-1">NIM</label>
+            <input type="text" id="nim" name="nim" class="w-full px-3 py-2 border border-gray-300 rounded text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+          <div>
+            <label for="nama" class="block text-xs font-medium mb-1">Nama</label>
+            <input type="text" id="nama" name="nama" class="w-full px-3 py-2 border border-gray-300 rounded text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div class="flex justify-end gap-2 pt-2">
+            <label for="modal-toggle" class="cursor-pointer bg-gray-400 hover:bg-gray-500 text-white text-sm px-4 py-2 rounded">Batal</label>
+            <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white text-sm px-4 py-2 rounded">Simpan</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
