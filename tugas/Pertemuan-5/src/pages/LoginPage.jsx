@@ -1,0 +1,76 @@
+import { useState } from "react";
+import { useNavigate, Navigate } from "react-router-dom";
+import Card from "../components/molecules/Card";
+import Form from "../components/molecules/Form";
+import users from "../data/users.json";
+
+const fields = [
+  { id: "email", label: "Email", type: "email", placeholder: "Masukkan email" },
+  {
+    id: "password",
+    label: "Password",
+    type: "password",
+    placeholder: "Masukkan password",
+  },
+];
+
+function LoginPage() {
+  const navigate = useNavigate();
+  const [error, setError] = useState("");
+
+  // Kalau sudah login, tidak perlu ke halaman login lagi
+  if (localStorage.getItem("user")) {
+    return <Navigate to="/admin/dashboard" replace />;
+  }
+
+  const handleLogin = ({ email, password }) => {
+    // Cocokkan dengan data JSON dummy
+    const user = users.find((u) => u.email === email && u.password === password);
+
+    if (!user) {
+      setError("Email atau password salah.");
+      return;
+    }
+
+    // Simpan sesi login di localStorage
+    localStorage.setItem(
+      "user",
+      JSON.stringify({ id: user.id, nama: user.nama, email: user.email })
+    );
+    navigate("/admin/dashboard", { replace: true });
+  };
+
+  return (
+    <Card
+      title="Login"
+      titleClassName="text-2xl font-bold text-blue-600 text-center"
+      className="p-8"
+    >
+      <Form fields={fields} onSubmit={handleLogin} submitText="Login" submitSize="full">
+        {error && <p className="text-xs text-red-600">{error}</p>}
+        <div className="flex items-center justify-between text-xs">
+          <label className="flex items-center gap-2 text-gray-700">
+            <input
+              type="checkbox"
+              defaultChecked
+              className="rounded border-gray-300 text-blue-600"
+            />
+            Ingat saya
+          </label>
+          <a href="#" className="text-blue-600 hover:underline">
+            Lupa password?
+          </a>
+        </div>
+      </Form>
+
+      <p className="text-center text-xs text-gray-700 mt-5">
+        Belum punya akun?{" "}
+        <a href="#" className="text-blue-600 hover:underline">
+          Daftar
+        </a>
+      </p>
+    </Card>
+  );
+}
+
+export default LoginPage;
