@@ -1,0 +1,7 @@
+[
+  { "nim": "20211001", "nama": "Budi Santoso", "prodi": "Teknik Informatika", "angkatan": "2021", "email": "budi@mail.com" },
+  { "nim": "20211002", "nama": "Siti Aminah", "prodi": "Teknik Informatika", "angkatan": "2021", "email": "siti@mail.com" },
+  { "nim": "20211003", "nama": "Andi Pratama", "prodi": "Sistem Informasi", "angkatan": "2021", "email": "andi@mail.com" },
+  { "nim": "20211004", "nama": "Dewi Lestari", "prodi": "Sistem Informasi", "angkatan": "2021", "email": "dewi@mail.com" },
+  { "nim": "20211005", "nama": "Rizky Ramadhan", "prodi": "Teknik Informatika", "angkatan": "2021", "email": "rizky@mail.com" }
+]
