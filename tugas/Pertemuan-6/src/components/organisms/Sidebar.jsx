@@ -3,8 +3,8 @@ import Icon from "../atoms/Icon";
 import Avatar from "../atoms/Avatar";
 
 const menu = [
-  { to: "/admin/dashboard", label: "Dashboard", icon: "🏠" },
-  { to: "/admin/mahasiswa", label: "Mahasiswa", icon: "🎓" },
+  { to: "/admin/dashboard", label: "Dashboard", icon: "home" },
+  { to: "/admin/mahasiswa", label: "Mahasiswa", icon: "users" },
 ];
 
 function Sidebar() {
