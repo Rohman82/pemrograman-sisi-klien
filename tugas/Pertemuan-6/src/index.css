@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink-950: #0c162b;
+  --color-ink-900: #12203b;
+  --color-ink-800: #1b2e54;
+  --color-ink-700: #2a426f;
+  --color-ink-500: #5a6d91;
+  --color-ink-300: #a9b4ca;
+  --color-ink-100: #e1e6ef;
+  --color-ink-50: #f2f4f8;
+
+  --color-saffron-500: #f5b031;
+  --color-saffron-100: #fdf0d0;
+  --color-leaf-600: #1e8e5a;
+  --color-leaf-50: #e6f5ed;
+  --color-brick-600: #c93b4b;
+  --color-brick-50: #fbeaec;
+}
