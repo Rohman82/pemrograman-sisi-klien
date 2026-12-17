@@ -33,30 +33,21 @@ function LoginPage() {
     }
 
     // Simpan sesi login di localStorage
-    localStorage.setItem(
-      "user",
-      JSON.stringify({ id: user.id, nama: user.nama, email: user.email })
-    );
+    localStorage.setItem("user", JSON.stringify({ id: user.id, nama: user.nama, email: user.email }));
     navigate("/admin/dashboard", { replace: true });
   };
 
   return (
     <div>
-      <h1 className="font-display text-3xl font-semibold text-ink-900">Login</h1>
-      <p className="text-sm text-ink-500 mt-1 mb-6">
-        Masuk untuk mengelola data mahasiswa.
-      </p>
+      <h1 className="font-display text-3xl font-semibold text-ink-900 text-center">Login</h1>
+      <p className="text-sm text-ink-500 mt-1 mb-6 text-center"></p>
 
       <Card>
         <Form fields={fields} onSubmit={handleLogin} submitText="Login" submitSize="full">
           {error && <p className="text-xs text-brick-600">{error}</p>}
           <div className="flex items-center justify-between text-xs">
             <label className="flex items-center gap-2 text-ink-700">
-              <input
-                type="checkbox"
-                defaultChecked
-                className="rounded border-ink-300 accent-ink-900"
-              />
+              <input type="checkbox" defaultChecked className="rounded border-ink-300 accent-ink-900" />
               Ingat saya
             </label>
             <a href="#" className="text-ink-700 font-medium hover:underline">
