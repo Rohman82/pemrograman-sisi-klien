@@ -1,0 +1,135 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nama": "Administrator",
+      "email": "admin@mail.com",
+      "password": "admin123"
+    },
+    {
+      "nama": "Man",
+      "email": "man45@mail.com",
+      "password": "admin123",
+      "id": 2
+    }
+  ],
+  "mahasiswa": [
+    {
+      "id": "20211001",
+      "nim": "20211001",
+      "nama": "Budi Santoso",
+      "status": true,
+      "prodi": "Teknik Informatika",
+      "angkatan": "2021",
+      "email": "budi@mail.com"
+    },
+    {
+      "id": "20211002",
+      "nim": "20211002",
+      "nama": "Siti Aminah",
+      "status": true,
+      "prodi": "Teknik Informatika",
+      "angkatan": "2021",
+      "email": "siti@mail.com"
+    },
+    {
+      "id": "20211003",
+      "nim": "20211003",
+      "nama": "Andi Pratama",
+      "status": false,
+      "prodi": "Sistem Informasi",
+      "angkatan": "2021",
+      "email": "andi@mail.com"
+    },
+    {
+      "id": "20211004",
+      "nim": "20211004",
+      "nama": "Dewi Lestari",
+      "status": true,
+      "prodi": "Sistem Informasi",
+      "angkatan": "2021",
+      "email": "dewi@mail.com"
+    },
+    {
+      "id": "20211005",
+      "nim": "20211005",
+      "nama": "Rizky Ramadhan",
+      "status": false,
+      "prodi": "Teknik Informatika",
+      "angkatan": "2021",
+      "email": "rizky@mail.com"
+    }
+  ],
+  "dosen": [
+    {
+      "id": "0601018801",
+      "nidn": "0601018801",
+      "nama": "Dr. Ahmad Fadli, M.Kom",
+      "email": "ahmad.fadli@mail.com",
+      "keahlian": "Pemrograman Web"
+    },
+    {
+      "id": "0602028502",
+      "nidn": "0602028502",
+      "nama": "Rina Marlina, M.T.",
+      "email": "rina.marlina@mail.com",
+      "keahlian": "Basis Data"
+    },
+    {
+      "id": "0603038203",
+      "nidn": "0603038203",
+      "nama": "Bambang Prasetyo, M.Cs.",
+      "email": "bambang.p@mail.com",
+      "keahlian": "Jaringan Komputer"
+    },
+    {
+      "id": "0604048904",
+      "nidn": "0604048904",
+      "nama": "Dewi Kartika, M.Kom",
+      "email": "dewi.kartika@mail.com",
+      "keahlian": "Kecerdasan Buatan"
+    }
+  ],
+  "matakuliah": [
+    {
+      "id": "TIF501",
+      "kode": "TIF501",
+      "nama": "Pemrograman Sisi Klien",
+      "sks": 3,
+      "semester": 5,
+      "dosenId": "0601018801"
+    },
+    {
+      "id": "TIF502",
+      "kode": "TIF502",
+      "nama": "Basis Data Lanjut",
+      "sks": 3,
+      "semester": 5,
+      "dosenId": "0602028502"
+    },
+    {
+      "id": "TIF301",
+      "kode": "TIF301",
+      "nama": "Jaringan Komputer",
+      "sks": 3,
+      "semester": 3,
+      "dosenId": "0603038203"
+    },
+    {
+      "id": "TIF601",
+      "kode": "TIF601",
+      "nama": "Kecerdasan Buatan",
+      "sks": 3,
+      "semester": 6,
+      "dosenId": "0604048904"
+    },
+    {
+      "id": "TIF302",
+      "kode": "TIF302",
+      "nama": "Pemrograman Web Dasar",
+      "sks": 2,
+      "semester": 3,
+      "dosenId": "0601018801"
+    }
+  ]
+}
